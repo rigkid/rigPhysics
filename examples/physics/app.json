@@ -1,0 +1,29 @@
+{
+  "name": "physics",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "rigPhysics example - SPhysics idle without a leaf engine",
+  "window": { "width": 800, "height": 600, "title": "rigPhysics - physics" },
+  "dependencies": [
+    {
+      "name": "rigComponent",
+      "url": "https://github.com/rigkid/rigComponent.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigPhysics",
+      "url": "https://github.com/rigkid/rigPhysics.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigSystems",
+      "url": "https://github.com/rigkid/rigSystems.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigRender3D",
+      "url": "https://github.com/rigkid/rigRender3D.git",
+      "ref": "main"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "rigPhysics",
+  "url": "https://github.com/rigkid/rigPhysics.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "MIT Rigkid Contributors",
+  "description": "Sim step seam: ISimBackend + SPhysics. Engines register from a leaf (rigJolt).",
+  "dependencies": [
+    {
+      "name": "rigSimComponent",
+      "url": "https://github.com/rigkid/rigSimComponent.git",
+      "ref": "main"
+    }
+  ],
+  "include_paths": [
+    "src"
+  ]
+}
