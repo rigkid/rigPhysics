@@ -8,6 +8,7 @@
 #include "CLight.h"
 #include "CTransform.h"
 #include "rig.h"
+#include "rig3D.h"
 #include "rigComponent.h"
 #include "rigPhysics.h"
 #include "rigRender3D.h"
@@ -44,6 +45,7 @@ void PhysicsApp::setup() {
 	packs->registerPack<rigkit::rigSimComponent>();
 	packs->registerPack<rigkit::rigPhysics>();
 	packs->registerPack<rigkit::rigSystems>();
+	packs->registerPack<rigkit::rig3D>();
 	packs->registerPack<rigkit::rigRender3D>();
 	packs->initAll();
 	packs->setupAll();
